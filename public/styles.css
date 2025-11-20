@@ -1,0 +1,57 @@
+:root{
+  --pink:#ff6fa3;
+  --light:#fff6f9;
+  --muted:#6b6b6b;
+  --card-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background: linear-gradient(180deg, #fff 0%, var(--light) 100%);
+  color:#333;
+}
+
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 20px;
+  background:linear-gradient(90deg,var(--pink), #ff9ec9);
+  color:white;
+  position:sticky;
+  top:0;
+}
+.topbar .brand{ font-weight:700; font-size:18px; }
+.topbar nav button{
+  background:transparent; border:none; color:white; margin-left:8px;
+  padding:8px 10px; border-radius:8px; cursor:pointer; font-weight:600;
+}
+.container{ padding:20px; max-width:1100px; margin:24px auto; }
+
+/* cards */
+.card{ background:white; border-radius:12px; box-shadow:var(--card-shadow); padding:16px; margin-bottom:16px; }
+
+.grid{ display:grid; gap:16px; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); }
+
+.btn{
+  background:var(--pink); color:white; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:700;
+}
+
+/* forms */
+.form-row{ display:flex; gap:10px; margin-bottom:10px; }
+.input, textarea, select{
+  padding:10px; border-radius:8px; border:1px solid #eee; flex:1;
+}
+
+/* smaller elements */
+.meta{ color:var(--muted); font-size:13px; }
+.footer{ text-align:center; padding:20px; color:var(--muted); }
+
+/* responsive chat box */
+.chat-window{ height:400px; display:flex; flex-direction:column; }
+.messages{ flex:1; overflow:auto; padding:10px; }
+.msg{ margin-bottom:8px; }
+.msg.me{ text-align:right; }
+.small{ font-size:12px; color:var(--muted); }
